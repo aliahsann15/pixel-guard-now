@@ -1,6 +1,6 @@
 # PixelGuard - Free Privacy-First Image Compressor & Resizer
 
-> https://pixelguard.site
+> https://pixelguard.criflet.com
 
 ## Overview
 PixelGuard is a fast, secure, and 100% client-side image compression and resizing tool. All processing happens in the browser - no uploads, no servers, no tracking.
@@ -14,12 +14,12 @@ PixelGuard is a fast, secure, and 100% client-side image compression and resizin
 - No registration required
 
 ## Main Pages
-- Homepage: https://pixelguard.site/ - Main image compression tool
-- About Us: https://pixelguard.site/about - Company information and mission
-- Blog: https://pixelguard.site/blog - Image optimization guides and tips
-- Privacy Policy: https://pixelguard.site/privacy-policy - Privacy practices
-- Terms of Service: https://pixelguard.site/terms-of-service - Terms and conditions
-- Contact Us: https://pixelguard.site/contact - Contact information
+- Homepage: https://pixelguard.criflet.com/ - Main image compression tool
+- About Us: https://pixelguard.criflet.com/about - Company information and mission
+- Blog: https://pixelguard.criflet.com/blog - Image optimization guides and tips
+- Privacy Policy: https://pixelguard.criflet.com/privacy-policy - Privacy practices
+- Terms of Service: https://pixelguard.criflet.com/terms-of-service - Terms and conditions
+- Contact Us: https://pixelguard.criflet.com/contact - Contact information
 
 ## Technology Stack
 - Client-side processing using Web Workers
@@ -39,4 +39,4 @@ free image compressor, browser image resizer, secure photo compression online, i
 
 ## Contact
 Email: aliahsann15@gmail.com
-Website: https://pixelguard.site
+Website: https://pixelguard.criflet.com
