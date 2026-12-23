@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pixelguard.site/sitemap.xml
+Sitemap: https://pixelguard.criflet.com/sitemap.xml
 
 # Google AdSense Bot
 User-agent: Mediapartners-Google
