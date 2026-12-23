@@ -6,7 +6,7 @@
 
   <!-- Homepage -->
   <url>
-    <loc>https://pixelguard.site/</loc>
+    <loc>https://pixelguard.criflet.com/</loc>
     <lastmod>2024-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -14,7 +14,7 @@
 
   <!-- Privacy Policy -->
   <url>
-    <loc>https://pixelguard.site/privacy-policy</loc>
+    <loc>https://pixelguard.criflet.com/privacy-policy</loc>
     <lastmod>2024-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -22,7 +22,7 @@
 
   <!-- Terms of Service -->
   <url>
-    <loc>https://pixelguard.site/terms-of-service</loc>
+    <loc>https://pixelguard.criflet.com/terms-of-service</loc>
     <lastmod>2024-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -30,7 +30,7 @@
 
   <!-- Contact Us -->
   <url>
-    <loc>https://pixelguard.site/contact</loc>
+    <loc>https://pixelguard.criflet.com/contact</loc>
     <lastmod>2024-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -38,7 +38,7 @@
 
   <!-- About Us -->
   <url>
-    <loc>https://pixelguard.site/about</loc>
+    <loc>https://pixelguard.criflet.com/about</loc>
     <lastmod>2024-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -46,7 +46,7 @@
 
   <!-- Blog Index -->
   <url>
-    <loc>https://pixelguard.site/blog</loc>
+    <loc>https://pixelguard.criflet.com/blog</loc>
     <lastmod>2024-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -54,42 +54,42 @@
 
   <!-- Blog Posts -->
   <url>
-    <loc>https://pixelguard.site/blog/why-client-side-image-compression-matters-for-privacy</loc>
+    <loc>https://pixelguard.criflet.com/blog/why-client-side-image-compression-matters-for-privacy</loc>
     <lastmod>2024-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://pixelguard.site/blog/complete-guide-image-formats-jpeg-png-webp-avif</loc>
+    <loc>https://pixelguard.criflet.com/blog/complete-guide-image-formats-jpeg-png-webp-avif</loc>
     <lastmod>2024-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://pixelguard.site/blog/how-to-optimize-images-for-web-performance</loc>
+    <loc>https://pixelguard.criflet.com/blog/how-to-optimize-images-for-web-performance</loc>
     <lastmod>2024-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://pixelguard.site/blog/best-image-sizes-social-media-platforms-2025</loc>
+    <loc>https://pixelguard.criflet.com/blog/best-image-sizes-social-media-platforms-2025</loc>
     <lastmod>2024-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://pixelguard.site/blog/batch-image-processing-save-time-bulk-compression</loc>
+    <loc>https://pixelguard.criflet.com/blog/batch-image-processing-save-time-bulk-compression</loc>
     <lastmod>2024-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://pixelguard.site/blog/understanding-image-quality-file-size-trade-offs</loc>
+    <loc>https://pixelguard.criflet.com/blog/understanding-image-quality-file-size-trade-offs</loc>
     <lastmod>2024-11-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
