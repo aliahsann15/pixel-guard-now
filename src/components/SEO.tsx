@@ -15,7 +15,7 @@ const setMeta = (selector: string, attribute: 'content' | 'href', value: string)
 
 const SEO = ({ title, description, path = '/' }: SEOProps) => {
   useEffect(() => {
-    const url = `https://pixelguard.site${path}`;
+    const url = `https://pixelguard.criflet.com${path}`;
 
     document.title = title;
     setMeta('meta[name="description"]', 'content', description);
